@@ -3,6 +3,7 @@ import Nav from 'react-bootstrap/Nav';
 import Navbar from 'react-bootstrap/Navbar';
 // this is did the diffrence i i have use logo inside the img src value.import logo from '../images/logocompany.svg';
 // best approceh is follow ///hello dhanish
+// best approceh is follow dhanish changed for git
 import { ReactComponent as Logo } from '../images/logocompany.svg'; // so i can simply use Logo tag in code
 
 const Header = (props) => {
